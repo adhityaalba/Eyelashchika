@@ -93,9 +93,16 @@ export function GallerySection({ locale }: { locale: Locale }) {
     };
     let active = true;
     let frame = 0;
+    const marqueeTrigger = ScrollTrigger.create({
+      trigger: inquiry,
+      start: "top bottom",
+      end: "bottom top",
+      invalidateOnRefresh: true,
+      onUpdate: () => update(),
+      onRefresh: () => update(),
+    });
     window.addEventListener("scroll", update, { passive: true });
     window.addEventListener("resize", update);
-    ScrollTrigger.addEventListener("update", update);
     document.fonts?.ready.then(() => {
       if (active) update();
     });
@@ -105,7 +112,7 @@ export function GallerySection({ locale }: { locale: Locale }) {
       active = false;
       window.removeEventListener("scroll", update);
       window.removeEventListener("resize", update);
-      ScrollTrigger.removeEventListener("update", update);
+      marqueeTrigger.kill();
       if (frame) window.cancelAnimationFrame(frame);
       gsap.set(track, { clearProps: "transform" });
     };

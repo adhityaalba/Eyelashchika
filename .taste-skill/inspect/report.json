@@ -1,0 +1,2425 @@
+{
+ "url": "http://localhost:3126",
+ "at": "2026-12-09T17:21:34.164Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.3,
+    0.71,
+    0.66,
+    0.81,
+    0.91,
+    0.62,
+    0.5,
+    0.71,
+    0.57,
+    0.68
+   ],
+   "motion": {
+    "elements": 39,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 39,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 8367,
+     "screens": 9.3,
+     "words": 974,
+     "img": 12,
+     "video": 0,
+     "canvas": 1,
+     "svg": 26,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 9,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fgallery%2Fstudio-tools-fla",
+      "image?url=%2Fimages%2Fgallery%2Fhero-lash-macro.",
+      "image?url=%2Fimages%2Fgallery%2Flash-russian-wis",
+      "image?url=%2Fimages%2Fgallery%2Fhero-lash-macro.",
+      "image?url=%2Fimages%2Fgallery%2Fnail-art-editori",
+      "image?url=%2Fimages%2Fgallery%2Flash-russian-wis",
+      "image?url=%2Fimages%2Fgallery%2Fnail-glitter-fre",
+      "image?url=%2Fimages%2Fgallery%2Fstudio-tools-fla"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Detail kecil, pesona yang terasa.",
+     "words": 5,
+     "chars": 33,
+     "lines": 2,
+     "size": 63.4,
+     "vw": 4.4,
+     "font": "Cormorant Garamond Variable",
+     "weight": 500,
+     "tracking": -0.025,
+     "leading": 0.98,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.31,
+     "top": 309,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Detail kecil, pesona yang terasa.",
+     "words": 5,
+     "lines": 2,
+     "size": 63.4,
+     "font": "Cormorant Garamond Variable"
+    },
+    "headings": [
+     {
+      "text": "Detail kecil, pesona yang terasa.",
+      "words": 5,
+      "chars": 33,
+      "lines": 2,
+      "size": 63.4,
+      "vw": 4.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 309,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Kenali siluet bulu mata sebelum chat",
+      "words": 6,
+      "chars": 36,
+      "lines": 1,
+      "size": 43.9,
+      "vw": 3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 1080,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Katalog perawatan bulu mata & kuku",
+      "words": 6,
+      "chars": 34,
+      "lines": 2,
+      "size": 43.9,
+      "vw": 3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 1603,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Fokus pada kerapian helai dan detail kuku",
+      "words": 7,
+      "chars": 41,
+      "lines": 2,
+      "size": 43.9,
+      "vw": 3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 3001,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ruang merawat diri yang tenang di Mojoroto",
+      "words": 7,
+      "chars": 42,
+      "lines": 2,
+      "size": 43.9,
+      "vw": 3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.43,
+      "top": 5163,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Cara booking yang ringkas lewat WhatsApp",
+      "words": 6,
+      "chars": 40,
+      "lines": 2,
+      "size": 43.9,
+      "vw": 3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 5800,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ulasan Google Maps",
+      "words": 3,
+      "chars": 18,
+      "lines": 2,
+      "size": 43.9,
+      "vw": 3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 6841,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "4,8",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Cormorant Garamond Variable",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.05,
+      "top": 6959,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Lokasi studio & kontak resmi",
+      "words": 5,
+      "chars": 28,
+      "lines": 1,
+      "size": 43.9,
+      "vw": 3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 7397,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Eyelashchika",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 8027,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 6,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans Variable",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond Variable",
+       "share": 0.15,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      16,
+      20,
+      24,
+      44,
+      48,
+      60,
+      63
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans Variable",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.3
+     },
+     "measureChars": 86,
+     "max": {
+      "size": 63.4,
+      "vw": 4.4,
+      "font": "Cormorant Garamond Variable",
+      "text": "Detail kecil,"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf6f6",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#faf6f6",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0.29,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#f2eaeb",
+       "top": 907,
+       "hsl": {
+        "h": 353,
+        "s": 0.24,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#221b1e",
+       "top": 6695,
+       "hsl": {
+        "h": 334,
+        "s": 0.11,
+        "l": 0.12
+       }
+      },
+      {
+       "color": "#ebd4da",
+       "top": 7915,
+       "hsl": {
+        "h": 344,
+        "s": 0.37,
+        "l": 0.88
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1d181a",
+       "share": 0.72
+      },
+      {
+       "color": "#574b4f",
+       "share": 0.18
+      },
+      {
+       "color": "#8f4251",
+       "share": 0.06
+      },
+      {
+       "color": "#fcf9f8",
+       "share": 0.05
+      },
+      {
+       "color": "#f4e2e6",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#1d181a",
+      "hsl": {
+       "h": 336,
+       "s": 0.09,
+       "l": 0.1
+      },
+      "fg": "#fcf9f8"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 25,
+     "inHero": 4,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Booking WA",
+      "Booking via WhatsApp",
+      "Lihat layanan",
+      "Eyelash Couture"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 1,
+     "boxRadius": 99,
+     "squareMedia": 8,
+     "roundedMedia": 1,
+     "mediaRadius": 160,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 5507
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.91
+     },
+     {
+      "type": "img",
+      "ratio": 0.17
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond variable",
+     "plus jakarta sans variable"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 8367,
+    "margins": {
+     "left": 82,
+     "right": 86
+    },
+    "sections": [
+     {
+      "sel": "section#beranda.relative.overflow-clip",
+      "tag": "section",
+      "top": 80,
+      "height": 827,
+      "words": 76,
+      "media": 4,
+      "middle": 63,
+      "heading": {
+       "text": "Detail kecil,",
+       "size": 63,
+       "tag": "h1"
+      },
+      "left": 82,
+      "right": 82,
+      "textLeft": 82,
+      "textRight": 82,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.bg-[var(--surface-silk)].py-14",
+      "tag": "div",
+      "top": 907,
+      "height": 584,
+      "words": 63,
+      "media": 1,
+      "middle": 98,
+      "heading": {
+       "text": "Kenali siluet bulu mata sebelum chat",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 82,
+      "right": 146,
+      "textLeft": 82,
+      "textRight": 146,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.page-frame.pt-20",
+      "tag": "div",
+      "top": 1491,
+      "height": 1254,
+      "words": 343,
+      "media": 0,
+      "middle": 48,
+      "heading": {
+       "text": "Katalog perawatan bulu mata & kuku",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 82,
+      "right": 106,
+      "textLeft": 82,
+      "textRight": 106,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": true
+     },
+     {
+      "sel": "section#galeri.bg-[var(--surface-silk)].py-20",
+      "tag": "section",
+      "top": 2889,
+      "height": 2130,
+      "words": 133,
+      "media": 5,
+      "middle": 0,
+      "heading": {
+       "text": "Fokus pada kerapian helai dan detail kuku",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 79,
+      "right": 70,
+      "textLeft": 82,
+      "textRight": 98,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#tentang.py-[var(--section-gap)]",
+      "tag": "section",
+      "top": 5019,
+      "height": 781,
+      "words": 107,
+      "media": 1,
+      "middle": 37,
+      "heading": {
+       "text": "Ruang merawat diri yang tenang di Mojoroto",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 79,
+      "right": 113,
+      "textLeft": 740,
+      "textRight": 113,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.page-frame",
+      "tag": "div",
+      "top": 5800,
+      "height": 799,
+      "words": 140,
+      "media": 0,
+      "middle": 64,
+      "heading": {
+       "text": "Pilih layanan atau siapkan foto referensi",
+       "size": 24,
+       "tag": "h3"
+      },
+      "left": 82,
+      "right": 137,
+      "textLeft": 82,
+      "textRight": 137,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.mt-24.bg-[var(--night-ink)]",
+      "tag": "div",
+      "top": 6695,
+      "height": 514,
+      "words": 58,
+      "media": 0,
+      "middle": 59,
+      "heading": {
+       "text": "4,8",
+       "size": 60,
+       "tag": "span"
+      },
+      "left": 382,
+      "right": 387,
+      "textLeft": 382,
+      "textRight": 387,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#lokasi.page-frame.pb-20",
+      "tag": "section",
+      "top": 7353,
+      "height": 562,
+      "words": 68,
+      "media": 0,
+      "middle": 201,
+      "heading": {
+       "text": "Lokasi studio & kontak resmi",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 126,
+      "right": 139,
+      "textLeft": 126,
+      "textRight": 139,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.bg-[var(--surface-petal)].py-14",
+      "tag": "footer",
+      "top": 7915,
+      "height": 452,
+      "words": 47,
+      "media": 0,
+      "middle": 294,
+      "heading": {
+       "text": "Eyelashchika",
+       "size": 48,
+       "tag": "p"
+      },
+      "left": 130,
+      "right": 144,
+      "textLeft": 130,
+      "textRight": 250,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Detail kecil, pesona yang terasa.",
+      "size": 63,
+      "top": 309,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 82,
+      "n": 11
+     },
+     {
+      "x": 549,
+      "n": 10
+     },
+     {
+      "x": 977,
+      "n": 10
+     },
+     {
+      "x": 734,
+      "n": 4
+     },
+     {
+      "x": 122,
+      "n": 3
+     },
+     {
+      "x": 780,
+      "n": 2
+     },
+     {
+      "x": 889,
+      "n": 2
+     },
+     {
+      "x": 106,
+      "n": 1
+     },
+     {
+      "x": 382,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 44,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.37,
+    0.74,
+    0.54,
+    0.68,
+    0.94,
+    0.73,
+    0.74,
+    0.81,
+    0.51,
+    0.68,
+    0.59
+   ],
+   "motion": {
+    "elements": 39,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 39,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 10349,
+     "screens": 10.1,
+     "words": 969,
+     "img": 12,
+     "video": 0,
+     "canvas": 1,
+     "svg": 26,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 9,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fgallery%2Fstudio-tools-fla",
+      "image?url=%2Fimages%2Fgallery%2Fhero-lash-macro.",
+      "image?url=%2Fimages%2Fgallery%2Flash-russian-wis",
+      "image?url=%2Fimages%2Fgallery%2Fhero-lash-macro.",
+      "image?url=%2Fimages%2Fgallery%2Fnail-art-editori",
+      "image?url=%2Fimages%2Fgallery%2Flash-russian-wis",
+      "image?url=%2Fimages%2Fgallery%2Fnail-glitter-fre",
+      "image?url=%2Fimages%2Fgallery%2Fstudio-tools-fla"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Detail kecil, pesona yang terasa.",
+     "words": 5,
+     "chars": 33,
+     "lines": 2,
+     "size": 37.6,
+     "vw": 4.9,
+     "font": "Cormorant Garamond Variable",
+     "weight": 500,
+     "tracking": -0.025,
+     "leading": 0.98,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.34,
+     "top": 128,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Detail kecil, pesona yang terasa.",
+     "words": 5,
+     "lines": 2,
+     "size": 37.6,
+     "font": "Cormorant Garamond Variable"
+    },
+    "headings": [
+     {
+      "text": "Detail kecil, pesona yang terasa.",
+      "words": 5,
+      "chars": 33,
+      "lines": 2,
+      "size": 37.6,
+      "vw": 4.9,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 128,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Kenali siluet bulu mata sebelum chat",
+      "words": 6,
+      "chars": 36,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 3.8,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1327,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Katalog perawatan bulu mata & kuku",
+      "words": 6,
+      "chars": 34,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 3.8,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2199,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Fokus pada kerapian helai dan detail kuku",
+      "words": 7,
+      "chars": 41,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 3.8,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.73,
+      "top": 4245,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ruang merawat diri yang tenang di Mojoroto",
+      "words": 7,
+      "chars": 42,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 3.8,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6839,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Cara booking yang ringkas lewat WhatsApp",
+      "words": 6,
+      "chars": 40,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 3.8,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.82,
+      "top": 7330,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ulasan Google Maps",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 3.8,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 8592,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "4,8",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 60,
+      "vw": 7.8,
+      "font": "Cormorant Garamond Variable",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.09,
+      "top": 8646,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Lokasi studio & kontak resmi",
+      "words": 5,
+      "chars": 28,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 3.8,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.81,
+      "top": 9083,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Eyelashchika",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 9978,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 10,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 0,
+     "medianWords": 6,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans Variable",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond Variable",
+       "share": 0.15,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      16,
+      20,
+      24,
+      29,
+      38,
+      48,
+      60
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans Variable",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.3
+     },
+     "measureChars": 78,
+     "max": {
+      "size": 60,
+      "vw": 7.8,
+      "font": "Cormorant Garamond Variable",
+      "text": "4,8"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf6f6",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#faf6f6",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0.29,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#f2eaeb",
+       "top": 1247,
+       "hsl": {
+        "h": 353,
+        "s": 0.24,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#f4e2e6",
+       "top": 6259,
+       "hsl": {
+        "h": 347,
+        "s": 0.45,
+        "l": 0.92
+       }
+      },
+      {
+       "color": "#221b1e",
+       "top": 8391,
+       "hsl": {
+        "h": 334,
+        "s": 0.11,
+        "l": 0.12
+       }
+      },
+      {
+       "color": "#ebd4da",
+       "top": 9866,
+       "hsl": {
+        "h": 344,
+        "s": 0.37,
+        "l": 0.88
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1d181a",
+       "share": 0.72
+      },
+      {
+       "color": "#574b4f",
+       "share": 0.18
+      },
+      {
+       "color": "#8f4251",
+       "share": 0.06
+      },
+      {
+       "color": "#fcf9f8",
+       "share": 0.05
+      },
+      {
+       "color": "#f4e2e6",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#1d181a",
+      "hsl": {
+       "h": 336,
+       "s": 0.09,
+       "l": 0.1
+      },
+      "fg": "#fcf9f8"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 25,
+     "inHero": 4,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Booking WA",
+      "Booking via WhatsApp",
+      "Lihat layanan",
+      "Eyelash Couture"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 1,
+     "boxRadius": 99,
+     "squareMedia": 8,
+     "roundedMedia": 1,
+     "mediaRadius": 160,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 7121
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.92
+     },
+     {
+      "type": "img",
+      "ratio": 0.2
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond variable",
+     "plus jakarta sans variable"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 10349,
+    "margins": {
+     "left": 31,
+     "right": 34
+    },
+    "sections": [
+     {
+      "sel": "section#beranda.relative.overflow-clip",
+      "tag": "section",
+      "top": 80,
+      "height": 1167,
+      "words": 76,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "Detail kecil,",
+       "size": 38,
+       "tag": "h1"
+      },
+      "left": 31,
+      "right": 31,
+      "textLeft": 31,
+      "textRight": 31,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.bg-[var(--surface-silk)].py-14",
+      "tag": "div",
+      "top": 1247,
+      "height": 841,
+      "words": 63,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Kenali siluet bulu mata sebelum chat",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 95,
+      "textLeft": 31,
+      "textRight": 95,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.page-frame.pt-20",
+      "tag": "div",
+      "top": 2087,
+      "height": 1933,
+      "words": 343,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Katalog perawatan bulu mata & kuku",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 59,
+      "textLeft": 31,
+      "textRight": 59,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#galeri.bg-[var(--surface-silk)].py-20",
+      "tag": "section",
+      "top": 4109,
+      "height": 2062,
+      "words": 133,
+      "media": 5,
+      "middle": 0,
+      "heading": {
+       "text": "Fokus pada kerapian helai dan detail kuku",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 31,
+      "right": 34,
+      "textLeft": 31,
+      "textRight": 58,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#tentang.py-[var(--section-gap)]",
+      "tag": "section",
+      "top": 6171,
+      "height": 1159,
+      "words": 107,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 24,
+      "right": 24,
+      "textLeft": 31,
+      "textRight": 52,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.page-frame",
+      "tag": "div",
+      "top": 7330,
+      "height": 965,
+      "words": 140,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Pilih layanan atau siapkan foto referensi",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 31,
+      "right": 64,
+      "textLeft": 31,
+      "textRight": 64,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.mt-24.bg-[var(--night-ink)]",
+      "tag": "div",
+      "top": 8391,
+      "height": 560,
+      "words": 58,
+      "media": 0,
+      "middle": 81,
+      "heading": {
+       "text": "4,8",
+       "size": 60,
+       "tag": "span"
+      },
+      "left": 77,
+      "right": 88,
+      "textLeft": 77,
+      "textRight": 88,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#lokasi.page-frame.pb-20",
+      "tag": "section",
+      "top": 9039,
+      "height": 827,
+      "words": 68,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Lokasi studio & kontak resmi",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 75,
+      "right": 88,
+      "textLeft": 75,
+      "textRight": 88,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.bg-[var(--surface-petal)].py-14",
+      "tag": "footer",
+      "top": 9866,
+      "height": 483,
+      "words": 47,
+      "media": 0,
+      "middle": 40,
+      "heading": {
+       "text": "Eyelashchika",
+       "size": 48,
+       "tag": "p"
+      },
+      "left": 79,
+      "right": 93,
+      "textLeft": 79,
+      "textRight": 199,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Detail kecil, pesona yang terasa.",
+      "size": 38,
+      "top": 128,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 31,
+      "n": 14
+     },
+     {
+      "x": 55,
+      "n": 11
+     },
+     {
+      "x": 422,
+      "n": 10
+     },
+     {
+      "x": 71,
+      "n": 8
+     },
+     {
+      "x": 398,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 44,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.54,
+    0.73,
+    0.62,
+    0.71,
+    0.63,
+    0.64,
+    0.72,
+    0.94,
+    0.95,
+    0.98,
+    0.73,
+    0.71
+   ],
+   "motion": {
+    "elements": 39,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 39,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 14091,
+     "screens": 16.7,
+     "words": 967,
+     "img": 12,
+     "video": 0,
+     "canvas": 1,
+     "svg": 26,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 7,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fgallery%2Fhero-lash-macro.",
+      "image?url=%2Fimages%2Fgallery%2Fhero-lash-macro.",
+      "image?url=%2Fimages%2Fgallery%2Fnail-art-editori",
+      "image?url=%2Fimages%2Fgallery%2Flash-russian-wis",
+      "image?url=%2Fimages%2Fgallery%2Fnail-glitter-fre",
+      "image?url=%2Fimages%2Fgallery%2Fstudio-tools-fla",
+      "image?url=%2Fimages%2Fgallery%2Fstudio-tools-fla"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Detail kecil, pesona yang terasa.",
+     "words": 5,
+     "chars": 33,
+     "lines": 2,
+     "size": 37.6,
+     "vw": 9.6,
+     "font": "Cormorant Garamond Variable",
+     "weight": 500,
+     "tracking": -0.025,
+     "leading": 0.98,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.67,
+     "top": 104,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Detail kecil, pesona yang terasa.",
+     "words": 5,
+     "lines": 2,
+     "size": 37.6,
+     "font": "Cormorant Garamond Variable"
+    },
+    "headings": [
+     {
+      "text": "Detail kecil, pesona yang terasa.",
+      "words": 5,
+      "chars": 33,
+      "lines": 2,
+      "size": 37.6,
+      "vw": 9.6,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.67,
+      "top": 104,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Kenali siluet bulu mata sebelum chat",
+      "words": 6,
+      "chars": 36,
+      "lines": 2,
+      "size": 28.8,
+      "vw": 7.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1295,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Katalog perawatan bulu mata & kuku",
+      "words": 6,
+      "chars": 34,
+      "lines": 2,
+      "size": 28.8,
+      "vw": 7.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2285,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Fokus pada kerapian helai dan detail kuku",
+      "words": 7,
+      "chars": 41,
+      "lines": 2,
+      "size": 28.8,
+      "vw": 7.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5827,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ruang merawat diri yang tenang di Mojoroto",
+      "words": 7,
+      "chars": 42,
+      "lines": 2,
+      "size": 28.8,
+      "vw": 7.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 9431,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Cara booking yang ringkas lewat WhatsApp",
+      "words": 6,
+      "chars": 40,
+      "lines": 2,
+      "size": 28.8,
+      "vw": 7.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 10318,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ulasan Google Maps",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 28.8,
+      "vw": 7.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.73,
+      "top": 11748,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "4,8",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 60,
+      "vw": 15.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.18,
+      "top": 11799,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Lokasi studio & kontak resmi",
+      "words": 5,
+      "chars": 28,
+      "lines": 2,
+      "size": 28.8,
+      "vw": 7.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.73,
+      "top": 12469,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "+62 812-3628-4365",
+      "words": 2,
+      "chars": 17,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond Variable",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.49,
+      "top": 12760,
+      "tag": "a",
+      "kind": "statement"
+     },
+     {
+      "text": "@eyelashchika",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond Variable",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 12848,
+      "tag": "a",
+      "kind": "statement"
+     },
+     {
+      "text": "Eyelashchika",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond Variable",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.73,
+      "top": 13460,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Plus Jakarta Sans Variable",
+       "share": 0.85,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond Variable",
+       "share": 0.15,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      16,
+      20,
+      24,
+      29,
+      36,
+      38,
+      60
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Plus Jakarta Sans Variable",
+      "size": 16,
+      "leading": 1.6,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 16.3
+     },
+     "measureChars": 37,
+     "max": {
+      "size": 60,
+      "vw": 15.4,
+      "font": "Cormorant Garamond Variable",
+      "text": "4,8"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.02,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf6f6",
+     "bodyBgHsl": {
+      "h": 0,
+      "s": 0.29,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#faf6f6",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0.29,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#f4e2e6",
+       "top": 636,
+       "hsl": {
+        "h": 347,
+        "s": 0.45,
+        "l": 0.92
+       }
+      },
+      {
+       "color": "#f2eaeb",
+       "top": 1239,
+       "hsl": {
+        "h": 353,
+        "s": 0.24,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#221b1e",
+       "top": 11636,
+       "hsl": {
+        "h": 334,
+        "s": 0.11,
+        "l": 0.12
+       }
+      },
+      {
+       "color": "#ebd4da",
+       "top": 13372,
+       "hsl": {
+        "h": 344,
+        "s": 0.37,
+        "l": 0.88
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#1d181a",
+       "share": 0.72
+      },
+      {
+       "color": "#574b4f",
+       "share": 0.18
+      },
+      {
+       "color": "#8f4251",
+       "share": 0.06
+      },
+      {
+       "color": "#fcf9f8",
+       "share": 0.05
+      },
+      {
+       "color": "#f4e2e6",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#1d181a",
+      "hsl": {
+       "h": 336,
+       "s": 0.09,
+       "l": 0.1
+      },
+      "fg": "#fcf9f8"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 24,
+     "inHero": 3,
+     "radius": "pill",
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Booking via WhatsApp",
+      "Lihat layanan",
+      "Eyelash Couture"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 1,
+     "boxRadius": 99,
+     "squareMedia": 7,
+     "roundedMedia": 1,
+     "mediaRadius": 160,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 9871
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.91
+     },
+     {
+      "type": "img",
+      "ratio": 0.21
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond variable",
+     "plus jakarta sans variable"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 14091,
+    "margins": {
+     "left": 19,
+     "right": 19
+    },
+    "sections": [
+     {
+      "sel": "section#beranda.relative.overflow-clip",
+      "tag": "section",
+      "top": 72,
+      "height": 1167,
+      "words": 76,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "Detail kecil,",
+       "size": 38,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 23,
+      "textLeft": 20,
+      "textRight": 23,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.bg-[var(--surface-silk)].py-14",
+      "tag": "div",
+      "top": 1239,
+      "height": 966,
+      "words": 63,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Kenali siluet bulu mata sebelum chat",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 29,
+      "textLeft": 20,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.page-frame.pt-20",
+      "tag": "div",
+      "top": 2205,
+      "height": 3454,
+      "words": 343,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Katalog perawatan bulu mata & kuku",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 29,
+      "textLeft": 20,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#galeri.bg-[var(--surface-silk)].py-20",
+      "tag": "section",
+      "top": 5747,
+      "height": 3287,
+      "words": 133,
+      "media": 5,
+      "middle": 0,
+      "heading": {
+       "text": "Fokus pada kerapian helai dan detail kuku",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 19,
+      "right": 19,
+      "textLeft": 20,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#tentang.py-[var(--section-gap)]",
+      "tag": "section",
+      "top": 9033,
+      "height": 1259,
+      "words": 107,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Ruang merawat diri yang tenang di Mojoroto",
+       "size": 29,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 21,
+      "textLeft": 20,
+      "textRight": 21,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div.page-frame",
+      "tag": "div",
+      "top": 10292,
+      "height": 1248,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.mt-24.bg-[var(--night-ink)]",
+      "tag": "div",
+      "top": 11636,
+      "height": 687,
+      "words": 58,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "4,8",
+       "size": 60,
+       "tag": "span"
+      },
+      "left": 52,
+      "right": 56,
+      "textLeft": 52,
+      "textRight": 56,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#lokasi.page-frame.pb-20",
+      "tag": "section",
+      "top": 12411,
+      "height": 961,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer.bg-[var(--surface-petal)].py-14",
+      "tag": "footer",
+      "top": 13372,
+      "height": 719,
+      "words": 47,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Eyelashchika",
+       "size": 36,
+       "tag": "p"
+      },
+      "left": 52,
+      "right": 56,
+      "textLeft": 52,
+      "textRight": 56,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Detail kecil, pesona yang terasa.",
+      "size": 38,
+      "top": 104,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 44,
+      "n": 25
+     },
+     {
+      "x": 20,
+      "n": 13
+     }
+    ],
+    "leftBlocks": 38,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "untitled-section",
+   "width": 768,
+   "message": "A section carries text but no heading: section#tentang.py-[var(--section-gap)] at 6171px.",
+   "fix": "Name it with a short heading unless it is the continuation of the section above."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/Users/hastari/Documents/Project/aap/ClientFromMaps/eyelashchika/.taste-skill/inspect/desktop-fold.jpg",
+   "pages": [
+    "/Users/hastari/Documents/Project/aap/ClientFromMaps/eyelashchika/.taste-skill/inspect/desktop-page-01.jpg",
+    "/Users/hastari/Documents/Project/aap/ClientFromMaps/eyelashchika/.taste-skill/inspect/desktop-page-02.jpg",
+    "/Users/hastari/Documents/Project/aap/ClientFromMaps/eyelashchika/.taste-skill/inspect/desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/Users/hastari/Documents/Project/aap/ClientFromMaps/eyelashchika/.taste-skill/inspect/tablet-fold.jpg",
+   "pages": [
+    "/Users/hastari/Documents/Project/aap/ClientFromMaps/eyelashchika/.taste-skill/inspect/tablet-page-01.jpg",
+    "/Users/hastari/Documents/Project/aap/ClientFromMaps/eyelashchika/.taste-skill/inspect/tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/Users/hastari/Documents/Project/aap/ClientFromMaps/eyelashchika/.taste-skill/inspect/mobile-fold.jpg",
+   "pages": [
+    "/Users/hastari/Documents/Project/aap/ClientFromMaps/eyelashchika/.taste-skill/inspect/mobile-page-01.jpg",
+    "/Users/hastari/Documents/Project/aap/ClientFromMaps/eyelashchika/.taste-skill/inspect/mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
